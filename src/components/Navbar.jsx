@@ -22,7 +22,7 @@ const menu = [
 
 const Navbar = () => {
     return (
-        <div className='w-[1600px] mx-auto flex items-center py-3 justify-between'>
+        <div className='w-[1600px] mx-auto flex items-center py-4 justify-between'>
             <h2 className='text-[27px] font-medium text-blue-600'>Auction<span className='text-yellow-500 font-semibold '>Gallery</span></h2>
             <ul className='flex items-center gap-12 '>
                 {
