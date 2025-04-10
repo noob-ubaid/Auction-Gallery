@@ -1,15 +1,22 @@
+import { useState } from "react";
 import "./App.css";
 import Auctions from "./components/Auctions";
 import Banner from "./components/Banner";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
-import { FaHeart } from "react-icons/fa";
-import {  toast } from 'react-toastify';
+import { toast } from "react-toastify";
+import Favitems from "./components/Favitems";
+import Addeditems from "./components/Addeditems";
 function App() {
-  const handleBid = (table) =>{
-    toast("Items Added to your Favourite Lists")
-    console.log(table)
-  }
+  const [favList, setFavList] = useState([]);
+  const [bidPrice , setBidPrice] = useState(0)
+  const handleBid = (table , tk) => {
+    toast("Items Added to your Favourite Lists");
+    setFavList([...favList , table]);
+    const convertedTk = parseFloat(tk)
+    const newTk = bidPrice + convertedTk
+    setBidPrice(newTk)
+  };
   return (
     <>
       <Navbar></Navbar>
@@ -29,23 +36,9 @@ function App() {
 
             {/*  right side */}
             <div className="w-[30%] bg-white rounded-2xl">
-              <div className="flex justify-center py-3 items-center gap-3 border-b border-[#DCE5F3]">
-                <FaHeart className="text-3xl " />
-                <h4 className="text-3xl font-medium">Favorite Items</h4>
-              </div>
-              <div className="flex items-center justify-center border-b border-[#DCE5F3]">
-                <div className="flex flex-col items-center py-12 justify-center ">
-                  <h4 className="text-2xl font-medium">No favorites yet</h4>
-                  <p className="text-center opacity-80 mt-3">
-                    Click the heart icon on any item <br /> to add it to your
-                    favorites
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-center justify-between p-5">
-                <h4 className="text-[22px] font-medium">Total Bids Amount</h4>
-                <p className="font-medium text-lg">$0000</p>
-              </div>
+              {
+                favList.length > 0 ? <Addeditems bidPrice={bidPrice} favList={favList}></Addeditems> : <Favitems></Favitems>
+              }
             </div>
           </div>
         </div>

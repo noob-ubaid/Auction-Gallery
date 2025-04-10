@@ -9,7 +9,7 @@ createRoot(document.getElementById('root')).render(
     <App />
     <ToastContainer 
       position="top-right"
-      autoClose={3000}
+      autoClose={2500}
       hideProgressBar={false}
       newestOnTop={false}
       closeOnClick={false}
@@ -18,7 +18,7 @@ createRoot(document.getElementById('root')).render(
       draggable
       pauseOnHover
       theme="light"
-      bodyClassName="toastBody"
+      toastStyle={{ fontSize: "15px", fontWeight : '700' , fontFamily: 'Sora' , color: '#0E2954' }}
     />
   </StrictMode>,
 )

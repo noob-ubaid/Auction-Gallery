@@ -24,7 +24,7 @@ const Table = ( { table , handleBid }) => {
                 {table.timeLeft}
               </td>
               <td className="font-normal md:font-medium  text-center">
-                <button onClick={() => handleBid(table)}>
+                <button onClick={() => handleBid(table , table.currentBidPrice )}>
                   <FaHeart size={25}/>
                 </button>
               </td>
