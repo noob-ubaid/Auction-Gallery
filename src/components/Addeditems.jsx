@@ -1,13 +1,9 @@
-import React, { useState } from "react";
+import React from "react";
 import { FaHeart } from "react-icons/fa";
 import { RxCross1 } from "react-icons/rx";
-const Addeditems = ({ favList , bidPrice}) => {
-    const [mark,setMark] = useState(favList)
-    const handleCross = (id) => {
-        const remainingBook = mark.filter(card => card.id !== id)
-        setMark(remainingBook)
-        console.log(id)
-    }
+const Addeditems = ({ favList , bidPrice , handleCross}) => {
+  
+    
   return (
     <div>
       <div className="flex justify-center py-3 items-center gap-3 border-b border-[#DCE5F3]">

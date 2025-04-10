@@ -17,6 +17,11 @@ function App() {
     const newTk = bidPrice + convertedTk
     setBidPrice(newTk)
   };
+  const handleCross = (id) => {
+    const remainingBook = favList.filter(card => card.id !== id)
+    setFavList(remainingBook)
+    // console.log(remainingBook)
+}
   return (
     <>
       <Navbar></Navbar>
@@ -37,7 +42,7 @@ function App() {
             {/*  right side */}
             <div className="w-[30%] bg-white rounded-2xl">
               {
-                favList.length > 0 ? <Addeditems bidPrice={bidPrice} favList={favList}></Addeditems> : <Favitems></Favitems>
+                favList.length > 0 ? <Addeditems bidPrice={bidPrice} handleCross={handleCross} favList={favList}></Addeditems> : <Favitems></Favitems>
               }
             </div>
           </div>

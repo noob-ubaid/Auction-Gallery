@@ -18,7 +18,7 @@ const Table = ( { table , handleBid }) => {
                 {table.title}
               </td>
               <td className="font-normal md:font-medium text-center">
-                {table.currentBidPrice}
+                $ {table.currentBidPrice}
               </td>
               <td className="font-normal md:font-medium text-center">
                 {table.timeLeft}
