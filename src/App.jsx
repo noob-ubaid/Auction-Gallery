@@ -1,11 +1,15 @@
 import "./App.css";
 import Auctions from "./components/Auctions";
-import Actions from "./components/Auctions";
 import Banner from "./components/Banner";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import { FaHeart } from "react-icons/fa";
+import {  toast } from 'react-toastify';
 function App() {
+  const handleBid = (table) =>{
+    toast("Items Added to your Favourite Lists")
+    console.log(table)
+  }
   return (
     <>
       <Navbar></Navbar>
@@ -20,7 +24,7 @@ function App() {
           </p>
           <div className="flex gap-6 items-start mt-8">
             <div className="w-[70%] bg-white rounded-2xl ">
-              <Auctions></Auctions>
+              <Auctions handleBid={handleBid}></Auctions>
             </div>
 
             {/*  right side */}

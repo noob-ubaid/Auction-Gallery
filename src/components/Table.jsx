@@ -1,6 +1,6 @@
 import React from 'react';
 import { FaHeart } from "react-icons/fa";
-const Table = ( { table }) => {
+const Table = ( { table , handleBid }) => {
     return (
         <>
              <tr
@@ -24,7 +24,7 @@ const Table = ( { table }) => {
                 {table.timeLeft}
               </td>
               <td className="font-normal md:font-medium  text-center">
-                <button>
+                <button onClick={() => handleBid(table)}>
                   <FaHeart size={25}/>
                 </button>
               </td>

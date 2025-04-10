@@ -1,9 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { FaHeart } from "react-icons/fa";
 import Table from "./Table";
-const Auctions = () => {
- 
-
+const Auctions = ({handleBid}) => {
   const [tables, setTables] = useState([]);
   useEffect(() => {
     fetch("data.json")
@@ -24,9 +22,9 @@ const Auctions = () => {
         </tr>
       </thead>
       <tbody>
-        {
-          tables.map(table => <Table key={table.id} table={table}></Table>)
-        }
+        {tables.map((table) => (
+          <Table handleBid={handleBid} key={table.id} table={table}></Table>
+        ))}
       </tbody>
     </table>
   );
