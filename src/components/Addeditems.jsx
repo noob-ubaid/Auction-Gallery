@@ -6,13 +6,13 @@ const Addeditems = ({ favList , bidPrice , handleCross}) => {
     
   return (
     <div>
-      <div className="flex justify-center py-3 items-center gap-3 border-b border-[#DCE5F3]">
+      <div className="flex justify-center py-3 items-center gap-3">
         <FaHeart className="text-3xl " />
         <h4 className="text-3xl font-medium">Favorite Items</h4>
       </div>
       <div className="flex flex-col gap-3">
         {favList.map((list, index) => (
-          <div key={index} className="border-b border-b-[#DCE5F3]">
+          <div key={index} className="border-t border-t-[#DCE5F3]">
             <div className="flex items-center gap-3 p-4">
               <img className="w-16 h-16 object-cover" src={list.image} alt="" />
               <div className="w-full">
@@ -31,7 +31,7 @@ const Addeditems = ({ favList , bidPrice , handleCross}) => {
           </div>
         ))}
       </div>
-      <div className="flex items-center justify-between p-5">
+      <div className="flex items-center justify-between p-5 border-t border-t-[#DCE5F3]">
         <h4 className="text-[22px] font-medium">Total Bids Amount</h4>
         <p className="font-medium text-lg">${bidPrice}</p>
       </div>

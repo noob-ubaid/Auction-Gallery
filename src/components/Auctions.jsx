@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import Table from "./Table";
-const Auctions = ({handleBid}) => {
+const Auctions = ({handleBid , disabledButtons}) => {
   const [tables, setTables] = useState([]);
   useEffect(() => {
     fetch("data.json")
@@ -11,7 +11,7 @@ const Auctions = ({handleBid}) => {
   return (
     <table className="w-full ">
       <thead>
-        <tr className="h-14 border-b border-b-[#DCE5F3]">
+        <tr className="h-14 ">
           <th colSpan={2} className="text-left pl-4">
             Items
           </th>
@@ -22,7 +22,7 @@ const Auctions = ({handleBid}) => {
       </thead>
       <tbody>
         {tables.map((table) => (
-          <Table handleBid={handleBid} key={table.id} table={table}></Table>
+          <Table disabledButtons={disabledButtons} handleBid={handleBid} key={table.id} table={table}></Table>
         ))}
       </tbody>
     </table>

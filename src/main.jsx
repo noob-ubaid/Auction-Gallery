@@ -18,7 +18,7 @@ createRoot(document.getElementById('root')).render(
       draggable
       pauseOnHover
       theme="light"
-      toastStyle={{ fontSize: "15px", fontWeight : '700' , fontFamily: 'Sora' , color: '#0E2954' }}
+      toastStyle={{ fontSize: "14px", fontWeight : '700' , fontFamily: 'Sora' , color: '#0E2954' }}
     />
   </StrictMode>,
 )

@@ -9,19 +9,27 @@ import Favitems from "./components/Favitems";
 import Addeditems from "./components/Addeditems";
 function App() {
   const [favList, setFavList] = useState([]);
-  const [bidPrice , setBidPrice] = useState(0)
-  const handleBid = (table , tk) => {
-    toast("Items Added to your Favourite Lists");
-    setFavList([...favList , table]);
-    const convertedTk = parseFloat(tk)
-    const newTk = bidPrice + convertedTk
-    setBidPrice(newTk)
+  const [bidPrice, setBidPrice] = useState(0);
+  const [disabledButtons, setDisabledButtons] = useState({});
+  const handleBid = (table, tk ) => {
+    toast.success("Items Added to your Favourite Lists");
+    setFavList([...favList, table]);
+    const convertedTk = parseFloat(tk);
+    const newTk = bidPrice + convertedTk;
+    setBidPrice(newTk);
+    handleColor(table.id)
   };
+ const handleColor = (id) => {
+  setDisabledButtons((prev) => ({
+    ...prev,
+    [id]: true,
+  }));
+ }
   const handleCross = (id) => {
-    const remainingBook = favList.filter(card => card.id !== id)
-    setFavList(remainingBook)
-    // console.log(remainingBook)
-}
+    toast("Items Removed to your Favourite Lists");
+    const remainingCard = favList.filter((card) => card.id !== id);
+    setFavList(remainingCard);
+  };
   return (
     <>
       <Navbar></Navbar>
@@ -36,14 +44,20 @@ function App() {
           </p>
           <div className="flex gap-6 items-start mt-8">
             <div className="w-[70%] bg-white rounded-2xl ">
-              <Auctions handleBid={handleBid}></Auctions>
+              <Auctions disabledButtons={disabledButtons} handleBid={handleBid}></Auctions>
             </div>
 
             {/*  right side */}
             <div className="w-[30%] bg-white rounded-2xl">
-              {
-                favList.length > 0 ? <Addeditems bidPrice={bidPrice} handleCross={handleCross} favList={favList}></Addeditems> : <Favitems></Favitems>
-              }
+              {favList.length > 0 ? (
+                <Addeditems
+                  bidPrice={bidPrice}
+                  handleCross={handleCross}
+                  favList={favList}
+                ></Addeditems>
+              ) : (
+                <Favitems></Favitems>
+              )}
             </div>
           </div>
         </div>
