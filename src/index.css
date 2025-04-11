@@ -2,3 +2,6 @@
 @plugin "daisyui";
 
 
+.banner-img{
+    background-image: url('banner.png');
+}

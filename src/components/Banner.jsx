@@ -1,7 +1,7 @@
 import React from "react";
 const Banner = () => {
   return (
-    <div className="bg-[url('banner.png')] w-full h-[700px] bg-cover bg-center ">
+    <div className="banner-img w-full h-[720px] bg-cover bg-center ">
       <div className="flex flex-col h-full pl-24 justify-center">
         <h4 className="text-white text-[45px] font-medium">
           Bid on Unique Items from <br /> Around the World

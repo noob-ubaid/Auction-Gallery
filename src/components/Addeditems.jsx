@@ -2,8 +2,6 @@ import React from "react";
 import { FaHeart } from "react-icons/fa";
 import { RxCross1 } from "react-icons/rx";
 const Addeditems = ({ favList , bidPrice , handleCross}) => {
-  
-    
   return (
     <div>
       <div className="flex justify-center py-3 items-center gap-3">
@@ -14,7 +12,7 @@ const Addeditems = ({ favList , bidPrice , handleCross}) => {
         {favList.map((list, index) => (
           <div key={index} className="border-t border-t-[#DCE5F3]">
             <div className="flex items-center gap-3 p-4">
-              <img className="w-16 h-16 object-cover" src={list.image} alt="" />
+              <img className="w-16 h-16 object-cover rounded-md" src={list.image} alt="" />
               <div className="w-full">
                 <div className="flex gap-2 justify-between ">
                   <p className="text-[14px] font-medium ">{list.title}</p>

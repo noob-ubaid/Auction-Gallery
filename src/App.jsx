@@ -26,7 +26,7 @@ function App() {
   }));
  }
   const handleCross = (id) => {
-    toast("Items Removed to your Favourite Lists");
+    toast.warn("Items Removed from your Favourite List");
     const remainingCard = favList.filter((card) => card.id !== id);
     setFavList(remainingCard);
   };

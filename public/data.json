@@ -6,7 +6,7 @@
     "currentBidPrice": "2850",
     "timeLeft": "1 Days left",
     "bidsCount": 2,
-    "image": "Bid1-min.png"
+    "image": "https://i.ibb.co.com/B226CfQx/Bid1-min.png"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "currentBidPrice": "3850",
     "timeLeft": "3 Days left",
     "bidsCount": 12,
-    "image": "Bid2-min.png"
+    "image": "https://i.ibb.co.com/d4QtWBJy/Bid2-min.png"
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "currentBidPrice": "2450",
     "timeLeft": "2 Days left",
     "bidsCount": 3,
-    "image": "Bid3-min.png"
+    "image": "https://i.ibb.co.com/Z6Mpb60d/Bid3-min.png"
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "currentBidPrice": "3850",
     "timeLeft": "4 Days left",
     "bidsCount": 22,
-    "image": "Bid4-min.png"
+    "image": "https://i.ibb.co.com/wZXYQGrT/Bid4-min.png"
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "currentBidPrice": "2250",
     "timeLeft": "6 Days left",
     "bidsCount": 2,
-    "image": "Bid5-min.png"
+    "image": "https://i.ibb.co.com/LXj94gXH/Bid5-min.png"
   },
   {
     "id": 6,
@@ -51,7 +51,7 @@
     "currentBidPrice": "5850",
     "timeLeft": "5 Days left",
     "bidsCount": 7,
-    "image": "Bid6-min.png"
+    "image": "https://i.ibb.co.com/8LbtxvQj/Bid6-min.png"
   },
   {
     "id": 7,
@@ -60,6 +60,6 @@
     "currentBidPrice": "3850",
     "timeLeft": "5 Days left",
     "bidsCount": 8,
-    "image": "Bid7-min.png"
+    "image": "https://i.ibb.co.com/gLR4pnMN/Bid7-min.png"
   }
 ]
